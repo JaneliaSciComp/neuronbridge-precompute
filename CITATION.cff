@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+title: neuronbridge-precompute
+authors:
+- family-names: Goina
+  given-names: Cristian
+  affiliation: Janelia Research Campus, Howard Hughes Medical Institute
+  orcid: https://orcid.org/0000-0003-2835-7602
+- family-names: Svirskas
+  given-names: Rob
+  affiliation: Janelia Research Campus, Howard Hughes Medical Institute
+  orcid: https://orcid.org/0000-0001-8374-6008
+- family-names: Rokicki
+  given-names: Konrad
+  affiliation: Janelia Research Campus, Howard Hughes Medical Institute
+  orcid: https://orcid.org/0000-0002-2799-9833
+abstract: Utilities for indexing and transferring of NeuronBridge-related files
+version: 3.1.1
+date-released: '2024-01-20'
+doi: 10.5281/zenodo.6588120
+repository-code: https://github.com/JaneliaSciComp/neuronbridge-precompute
+license: BSD-3-Clause
